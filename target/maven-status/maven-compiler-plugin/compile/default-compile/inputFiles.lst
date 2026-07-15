@@ -1,0 +1,17 @@
+/Users/sandaruabenayake/Project/Foodie/src/main/java/com/example/demo/DemoApplication.java
+/Users/sandaruabenayake/Project/Foodie/src/main/java/com/example/demo/controller/RecipeController.java
+/Users/sandaruabenayake/Project/Foodie/src/main/java/com/example/demo/controller/UserController.java
+/Users/sandaruabenayake/Project/Foodie/src/main/java/com/example/demo/dto/IngredientDTO.java
+/Users/sandaruabenayake/Project/Foodie/src/main/java/com/example/demo/dto/RecipeDTO.java
+/Users/sandaruabenayake/Project/Foodie/src/main/java/com/example/demo/dto/RecipeSuggestionRequestDTO.java
+/Users/sandaruabenayake/Project/Foodie/src/main/java/com/example/demo/dto/RecipeSuggestionResponseDTO.java
+/Users/sandaruabenayake/Project/Foodie/src/main/java/com/example/demo/dto/userDTO.java
+/Users/sandaruabenayake/Project/Foodie/src/main/java/com/example/demo/model/Ingredient.java
+/Users/sandaruabenayake/Project/Foodie/src/main/java/com/example/demo/model/Recipe.java
+/Users/sandaruabenayake/Project/Foodie/src/main/java/com/example/demo/model/RecipeIngredient.java
+/Users/sandaruabenayake/Project/Foodie/src/main/java/com/example/demo/model/User.java
+/Users/sandaruabenayake/Project/Foodie/src/main/java/com/example/demo/repo/IngredientRepo.java
+/Users/sandaruabenayake/Project/Foodie/src/main/java/com/example/demo/repo/RecipeRepo.java
+/Users/sandaruabenayake/Project/Foodie/src/main/java/com/example/demo/repo/UserRepo.java
+/Users/sandaruabenayake/Project/Foodie/src/main/java/com/example/demo/service/RecipeSuggestionService.java
+/Users/sandaruabenayake/Project/Foodie/src/main/java/com/example/demo/service/UserService.java

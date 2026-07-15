@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0f766e" />
+    <title>User Directory</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="workspace" aria-labelledby="page-title">
+        <header class="page-header">
+          <div>
+            <p class="eyebrow">Spring Boot CRUD</p>
+            <h1 id="page-title">User directory</h1>
+            <p class="subtitle">Create and maintain users from the connected API.</p>
+          </div>
+          <button id="refresh-button" class="icon-button" type="button" title="Refresh users" aria-label="Refresh users">
+            <span aria-hidden="true">&#8635;</span>
+          </button>
+        </header>
+
+        <section class="editor" aria-labelledby="editor-title">
+          <div class="section-heading">
+            <h2 id="editor-title">User details</h2>
+            <button id="cancel-button" class="text-button" type="button" hidden>Cancel edit</button>
+          </div>
+          <form id="user-form">
+            <label>
+              User ID
+              <input id="user-id" name="id" type="number" min="1" step="1" inputmode="numeric" required />
+            </label>
+            <label>
+              Name
+              <input id="user-name" name="name" type="text" maxlength="120" autocomplete="name" required />
+            </label>
+            <button id="submit-button" class="primary-button" type="submit">Add user</button>
+          </form>
+        </section>
+
+        <section class="directory" aria-labelledby="directory-title">
+          <div class="section-heading">
+            <div>
+              <h2 id="directory-title">All users</h2>
+              <p id="user-count" class="muted">Loading users...</p>
+            </div>
+          </div>
+          <p id="status" class="status" role="status" aria-live="polite"></p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th scope="col">ID</th><th scope="col">Name</th><th scope="col"><span class="sr-only">Actions</span></th></tr>
+              </thead>
+              <tbody id="user-list"></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>
